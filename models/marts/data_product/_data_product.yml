@@ -43,3 +43,10 @@ models:
       - is_empty:
           config:
             severity: error
+  - name: fct_data_product_access
+    description: >
+      List all data products where models do not have access configured to public
+    data_tests:
+      - is_empty:
+          config:
+            severity: error
