@@ -8,6 +8,7 @@ with test_cte as (
 
     from {{ ref('int_data_product_relationships') }}
     where lower(name) <> lower(config_schema)
+    or config_schema is null
 
 )
 
